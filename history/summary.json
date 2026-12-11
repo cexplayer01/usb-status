@@ -4,19 +4,20 @@
     "url": "https://dfwmow.app",
     "icon": "https://icons.duckduckgo.com/ip3/dfwmow.app.ico",
     "slug": "dfwmow-app-production-site",
-    "status": "up",
-    "uptime": "99.37%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.83%",
-    "uptimeYear": "99.37%",
+    "status": "down",
+    "uptime": "99.36%",
+    "uptimeDay": "98.98%",
+    "uptimeWeek": "99.85%",
+    "uptimeMonth": "98.80%",
+    "uptimeYear": "99.36%",
     "time": 401,
     "timeDay": 176,
     "timeWeek": 329,
     "timeMonth": 342,
     "timeYear": 401,
     "dailyMinutesDown": {
-      "2026-11-27": 512
+      "2026-11-27": 512,
+      "2026-12-11": 15
     }
   },
   {
@@ -24,19 +25,20 @@
     "url": "https://dfwmow.app/api/usb/preview?job_id=publication-job-000000000000000000000000",
     "icon": "https://icons.duckduckgo.com/ip3/dfwmow.app.ico",
     "slug": "headless-api-preview-status-auth-gate",
-    "status": "up",
-    "uptime": "99.37%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.83%",
-    "uptimeYear": "99.37%",
+    "status": "down",
+    "uptime": "99.36%",
+    "uptimeDay": "99.31%",
+    "uptimeWeek": "99.90%",
+    "uptimeMonth": "98.81%",
+    "uptimeYear": "99.36%",
     "time": 1646,
     "timeDay": 307,
     "timeWeek": 1349,
     "timeMonth": 1618,
     "timeYear": 1646,
     "dailyMinutesDown": {
-      "2026-11-27": 512
+      "2026-11-27": 512,
+      "2026-12-11": 10
     }
   },
   {
@@ -45,11 +47,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/usb-lab--dfwmow.netlify.app.ico",
     "slug": "lab-draft",
     "status": "up",
-    "uptime": "99.37%",
+    "uptime": "99.38%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.83%",
-    "uptimeYear": "99.37%",
+    "uptimeYear": "99.38%",
     "time": 580,
     "timeDay": 471,
     "timeWeek": 668,
@@ -64,11 +66,11 @@
     "url": "https://dfwmetro.net",
     "icon": "https://icons.duckduckgo.com/ip3/dfwmetro.net.ico",
     "slug": "dfwmetro-net-sister-property",
-    "status": "up",
+    "status": "down",
     "uptime": "99.37%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.83%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "98.82%",
     "uptimeYear": "99.37%",
     "time": 489,
     "timeDay": 317,
@@ -76,7 +78,8 @@
     "timeMonth": 421,
     "timeYear": 489,
     "dailyMinutesDown": {
-      "2026-11-27": 512
+      "2026-11-27": 512,
+      "2026-12-11": 5
     }
   },
   {
@@ -84,19 +87,20 @@
     "url": "https://testmyself.app",
     "icon": "https://icons.duckduckgo.com/ip3/testmyself.app.ico",
     "slug": "testmyself-app-sister-property",
-    "status": "up",
-    "uptime": "99.37%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "99.38%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.83%",
-    "uptimeYear": "99.37%",
+    "uptimeYear": "99.38%",
     "time": 433,
     "timeDay": 212,
     "timeWeek": 488,
     "timeMonth": 363,
     "timeYear": 433,
     "dailyMinutesDown": {
-      "2026-11-27": 512
+      "2026-11-27": 512,
+      "2026-12-11": 0
     }
   }
 ]
