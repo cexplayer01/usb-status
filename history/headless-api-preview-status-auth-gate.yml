@@ -1,7 +1,7 @@
 url: https://dfwmow.app/api/usb/preview?job_id=publication-job-000000000000000000000000
-status: down
-code: 0
-responseTime: 0
-lastUpdated: 2026-12-11T21:15:23.730Z
+status: up
+code: 401
+responseTime: 1899
+lastUpdated: 2026-12-12T12:02:15.032Z
 startTime: 2026-10-15T19:12:40.723Z
 generator: Upptime <https://github.com/upptime/upptime>
